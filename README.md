@@ -62,3 +62,30 @@ Example:
 4. Set up environment variables:
    - Create a .env file in the root directory.
    - Add the following variables:
+5. Run the application:
+   ```bash
+   npm run dev
+   ```
+
+---
+
+## Usage
+1. Open the application in your browser at http://localhost:3000.
+2. Signup with your gmail (OAuth 2 not firebase auth)
+3. Post or reply twitts
+
+---
+
+## Testing
+1. Run unit tests:
+   ```bash
+   npm test
+   ```
+2. Run integration tests:
+   ```bash
+   npm run test:integration
+   ```
+3. View test coverage:
+   ```bash
+   npm run coverage
+   ```
