@@ -1,5 +1,5 @@
 {
-  "name": "twitter-clone",
+  "name": "X",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -15,6 +15,13 @@
     "prepare": "husky install"
   },
   "dependencies": {
+    "@langchain/community": "^0.3.41",
+    "@langchain/core": "^0.3.48",
+    "@langchain/openai": "^0.5.7",
+    "langchain": "^0.3.24",
+    "openai": "^4.96.0",
+    "@supabase/supabase-js": "^2.49.4",
+    "ai": "^4.3.9",
     "@headlessui/react": "^1.7.2",
     "@heroicons/react": "^2.0.11",
     "clsx": "^1.2.1",
