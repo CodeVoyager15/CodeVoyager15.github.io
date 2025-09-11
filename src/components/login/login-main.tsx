@@ -17,14 +17,11 @@ export function LoginMain(): JSX.Element {
           layout='fill'
           useSkeleton
         />
-        {/* <i className='absolute'>
-          <CustomIcon className='h-96 w-96 text-white' iconName='TwitterIcon' />
-        </i> */}
       </div>
       <div className='flex flex-col items-center justify-between gap-6 p-8 lg:items-start lg:justify-center'>
         <i className='mb-0 self-center lg:mb-10 lg:self-auto'>
           <CustomIcon
-            className='-mt-4 h-6 w-6 text-accent-blue lg:h-12 lg:w-12 dark:lg:text-twitter-icon'
+            className='-mt-4 h-6 w-6 text-black lg:h-12 lg:w-12 dark:lg:text-twitter-icon'
             iconName='TwitterIcon'
           />
         </i>
